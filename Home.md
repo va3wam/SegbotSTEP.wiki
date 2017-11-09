@@ -1,1 +1,1 @@
-Welcome to the SegBotStep wiki! 
+Welcome to the SegbotSTEP wiki! 

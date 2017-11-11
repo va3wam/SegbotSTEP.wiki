@@ -1,1 +1,1 @@
-# These are the hiring details for the robot
+These are the wiring details for the robot

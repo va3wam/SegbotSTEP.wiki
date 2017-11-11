@@ -1,0 +1,1 @@
+# These are the hiring details for the robot

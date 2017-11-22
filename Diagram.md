@@ -1,1 +1,1 @@
-[[http://nerdpit.ca/ham/A4988-layout8.png]]
+Diagram pulled from nerdpit.ca [[http://nerdpit.ca/ham/A4988-layout8.png]]

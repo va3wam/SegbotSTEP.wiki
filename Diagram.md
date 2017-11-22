@@ -1,1 +1,1 @@
-[[https://github.com/va3wam/SegbotSTEP/images/A4988-layout8.png|alt=another diagram]]
+[[https://github.com/va3wam/SegbotSTEP/wiki/images/A4988-layout8.png|alt=another diagram]]

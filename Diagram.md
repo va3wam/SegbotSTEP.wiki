@@ -1,1 +1,1 @@
-[[![Layout Diagram](images/A4988-layout8.png)]]
+![Diagram.](/images/A4988-layout8.png)

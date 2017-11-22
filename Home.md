@@ -4,7 +4,7 @@ Welcome to the SegbotSTEP wiki. This is where we keep the details around design 
 * [Adafruit Feather HUZZAH](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/overview) development board based on ESP8266 @80MHz, 3.3V 4MB flash
 * [GY-521 MPU6050] 3-Axis Acceleration Gyroscope 6DOF Module - Blue (https://www.invensense.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf) 
 * Motor control TBD
-* Circuit Layout [[/images/A4988-layout8.pdf Diagram]]
+* Circuit Layout [[/images/A4988-layout8.pdf]]
   
 # IMU specs (MPU6050)
 * Model: GY-521 board has MPU6050 chip mounted on it

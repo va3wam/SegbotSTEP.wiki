@@ -1,1 +1,1 @@
-![Diagram.](https://github.com/va3wam/SegbotSTEP/images/A4988-layout8.png)
+[[https://github.com/va3wam/SegbotSTEP/images/A4988-layout8.png|alt=another diagram]]
